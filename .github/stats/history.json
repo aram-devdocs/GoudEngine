@@ -2998,5 +2998,16 @@
     "luarocks": 0,
     "go_versions": 0,
     "total": 13423
+  },
+  {
+    "date": "2026-12-13",
+    "crates_io": 71,
+    "nuget": 3257,
+    "pypi": 7231,
+    "npm": 2865,
+    "maven": 0,
+    "luarocks": 0,
+    "go_versions": 0,
+    "total": 13424
   }
 ]
